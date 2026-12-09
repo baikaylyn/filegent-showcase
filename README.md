@@ -8,11 +8,11 @@
 
 <p align="center">
   <img alt="platform" src="https://img.shields.io/badge/platform-macOS%2014%2B-lightgrey">
-  <img alt="version" src="https://img.shields.io/badge/version-1.0.7-blue">
-  <img alt="license" src="https://img.shields.io/badge/license-Proprietary-red">
+  <img alt="version" src="https://img.shields.io/badge/version-1.0.10-blue">
+  <img alt="license" src="https://img.shields.io/badge/license-MIT-brightgreen">
 </p>
 
-> 本仓库仅用于产品展示与问题反馈，**不包含源代码**（闭源软件）。
+> 本仓库用于产品展示与问题反馈。源码已 MIT 开源：https://github.com/baikaylyn/filegent
 
 ---
 
@@ -43,6 +43,7 @@ FileGent 把目录浏览做成「窗格 + 标签页」两层：一个窗口里�
 
 ## 功能
 
+- **Ctrl 框选**：列表 / 图标视图按住 `Ctrl` 直接拖矩形框选，拖到上下边缘自动滚动，一次可选完整段。
 - **压缩包浏览**：双击 `.zip` / `.tar` / `.tar.gz` 等归档直接进只读浏览窗口，能进子目录；双击里面的文件按需解压后打开，也支持「解压全部…」。不用先解压一层到桌面。
 - **检查器**：概览（名称、路径、大小、类型）、时间（创建 / 修改 / 访问）、文件夹内容速览（最近修改 5 项）、文件中转站。
 - **文件夹大小**：后台递归统计，`du` 兜底，修掉了部分目录显示 0 KB 的老问题；大小列可排序。
@@ -90,11 +91,11 @@ FileGent 把目录浏览做成「窗格 + 标签页」两层：一个窗口里�
 
 ## 版本
 
-当前版本 **1.0.7（build 19）**，详见 [CHANGELOG.md](CHANGELOG.md)。
+当前版本 **1.0.10（build 22）**，详见 [CHANGELOG.md](CHANGELOG.md)。
 
 ## 下载
 
-暂未提供公开下载（未做 Apple 公证，ad-hoc 签名分发）。如需试用或反馈问题，请在本仓库开 Issue。
+公开下载：[FileGent-1.0.10.dmg](https://github.com/baikaylyn/filegent/releases/latest)。源码与构建说明见 [baikaylyn/filegent](https://github.com/baikaylyn/filegent)（MIT）。
 
 > 未公证的包首次打开会被 Gatekeeper 拦：右键 App → 打开，或
 > `xattr -dr com.apple.quarantine /Applications/FileGent.app`。
@@ -107,4 +108,4 @@ FileGent 把目录浏览做成「窗格 + 标签页」两层：一个窗口里�
 
 ## 许可
 
-Copyright (c) 2026 baikaylyn. All rights reserved. 详见 [LICENSE](LICENSE)。
+MIT License，Copyright (c) 2026 baikaylyn。详见 [LICENSE](LICENSE)。
