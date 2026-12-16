@@ -8,7 +8,7 @@
 
 <p align="center">
   <img alt="platform" src="https://img.shields.io/badge/platform-macOS%2014%2B-lightgrey">
-  <img alt="version" src="https://img.shields.io/badge/version-1.0.11-blue">
+  <img alt="version" src="https://img.shields.io/badge/version-1.0.12-blue">
   <img alt="license" src="https://img.shields.io/badge/license-MIT-brightgreen">
 </p>
 
@@ -92,11 +92,11 @@ FileGent 把目录浏览做成「窗格 + 标签页」两层：一个窗口里�
 
 ## 版本
 
-当前版本 **1.0.11（build 23）**，详见 [CHANGELOG.md](CHANGELOG.md)。
+当前版本 **1.0.12（build 24）**，详见 [CHANGELOG.md](CHANGELOG.md)。
 
 ## 下载
 
-公开下载：[FileGent-1.0.11.dmg](https://github.com/baikaylyn/filegent/releases/latest)。源码与构建说明见 [baikaylyn/filegent](https://github.com/baikaylyn/filegent)（MIT）。
+公开下载：[FileGent-1.0.12.dmg](https://github.com/baikaylyn/filegent/releases/latest)。源码与构建说明见 [baikaylyn/filegent](https://github.com/baikaylyn/filegent)（MIT）。
 
 > 未公证的包首次打开会被 Gatekeeper 拦：右键 App → 打开，或
 > `xattr -dr com.apple.quarantine /Applications/FileGent.app`。
